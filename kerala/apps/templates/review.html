@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+    <head>
+        {% load static %}
+        <title>Review</title>
+        <link rel="stylesheet" href="{% static 'review.css' %}">
+    </head>
+    <body>
+        <div class="login">
+            <h1> Reviews</h1>
+            <div class="text">
+              <input type="text" placeholder="Review ID" name="" value=""/>
+            </div>
+            <div class="text">
+               <textarea placeholder="Review" class="form-control" rows=4></textarea>
+            </div>
+            <div class="text">
+                <input type="date" placeholder="Review Date" name="" value=""/>
+             </div>
+             <div class="text">
+                <input type="text" placeholder="User ID" name="" value=""/>
+             </div>
+            <a href="#"><input type="button" class="button" value="Submit"/></a>
+        </div>
+    </body>
+</html>        

@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+    <head>
+        {% load static %}
+        <title>Bus Stop</title>
+        <link rel="stylesheet" href="{% static 'rgb2.css' %}">
+    </head>
+    <body>
+        
+        <div class="container">
+            <div class="title"> Add Bus Stop</div>
+            <div class="content">
+                <form method="post" action="/addbusstop/">
+                    {% csrf_token %}
+            <div class="detail">
+            <div class="text">
+                <span class="detail"><b>Bus Stop ID</b></span>
+              <input type="text" placeholder="Enter the Bus Stop ID" name="busstopid" value=""/>
+            </div>
+            <div class="text">
+                <span class="detail"><b>Bus Stop Name</b></span>
+                <input type="text" placeholder="Enter the Bus Stop Name" name="stopname" value=""/>
+             </div>
+            
+             <div class="button">
+            <input type="submit" class="button" value="Submit"/>
+            </div>
+        </div></div>
+    </form>
+    </body>
+</html>        

@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+    <head>
+        {% load static %}
+        <title>Bus Timing</title>
+        <link rel="stylesheet" href="{% static 'rgb2.css' %}">
+    </head>
+    <body>
+        
+        <div class="container">
+            <div class="title"> Bus Time</div>
+            <div class="content">
+                <form method="post" action="/addbustime/">
+                    {% csrf_token %}
+                    <div class="detail">
+            <div class="text">
+                <span class="detail"><b>Bus Time Number</b></span>
+              <input type="text" placeholder="Enter the Bus Time Number" name="bustimeno" value=""/>
+            </div>
+            <div class="text">
+                <span class="detail"><b>Bus Number</b></span>
+                <input type="text" placeholder="Enter the Bus Number" name="busno" value=""/>
+             </div>
+            
+            <div class="text">
+                <span class="detail"><b>Bus Route ID</b></span>
+                <input type="text" placeholder="Enter the Bus Route ID" name="busrid" value=""/>
+             </div>
+             <div class="text">
+                <span class="detail"><b>Stop Name</b></span>
+                <input type="text" placeholder="Enter the Stop Name" name="stopname" value=""/>
+             </div>
+             <div class="text">
+                <span class="detail"><b>Expected Time</b></span>
+                <input type="text" placeholder="Enter the Expected Time of bus" name="etime" value=""/>
+             </div>
+             <div class="text">
+                <span class="detail"><b>Remark</b></span>
+                <input type="text" placeholder="Remark" name="remark" value=""/>
+             </div>
+             
+             
+
+             <div class="button">
+            <input type="submit" class="button" value="Submit"/>
+            </div>
+        </div></div></div>
+    </form> 
+    </body>
+</html>        

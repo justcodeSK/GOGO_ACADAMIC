@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+    <head>
+        {% load static %}
+        <title>Register Bus</title>
+        <link rel="stylesheet" href="{% static 'rgb2.css' %}">
+    </head>
+    <body>
+       <div class="container">
+         <div class="title"> Register Bus</div>
+         <div class="content">
+         <form method="post" action="/regbus/">
+            {% csrf_token %}
+            <div class="detail">
+            <div class="text">
+               <span class="detail"><b>Bus Number</b></span>
+               <input type="text" placeholder="Bus No" name="busno" value=""/>
+            </div>
+            
+            
+            <div class="text">
+               <span class="detail"><b>Bus Route ID</b></span>
+                <input type="text" placeholder="Bus Route ID" name="busrid" value=""/>
+             </div>
+            
+            <div class="text">
+               <span class="detail"><b>Bus Name</b></span>
+                <input type="text" placeholder="Bus Name" name="busname" value=""/>
+             </div>
+             <div class="text">
+               <span class="detail"><b>Permit Number</b></span>
+                <input type="text" placeholder="Permit Number" name="permitno" value=""/>
+             </div>
+             <div class="text">
+               <span class="detail"><b>Owner Name</b></span>
+                <input type="text" placeholder="Owner Name" name="ownername" value=""/>
+             </div>
+             <div class="text">
+               <span class="detail"><b>Address</b></span>
+                <textarea placeholder="Address" class="form-control" rows=3 name="address"></textarea>
+             </div>
+             <div class="text">
+               <span class="detail"><b>Mobile Number</b></span>
+                <input type="number" placeholder="Phone" name="mobile" value=""/>
+             </div>
+             <div class="text">
+               <span class="detail"><b>Email Address</b></span>
+                <input type="email" placeholder="Email Address" name="email" value=""/>
+             </div>
+             <div class="text">
+               <span class="detail"><b>Registration Number</b></span>
+                <input type="text" placeholder="Registration Number" name="regno" value=""/>
+             </div>
+             <div class="text">
+               <span class="detail"><b>Status</b></span>
+               <input type="text" placeholder="Status" name="status" value=""/>
+            </div>
+            <div class="button">
+            <input type="submit"  value="Submit"/>
+         </div>
+         </div>
+      </div>
+   </div>
+      </form>
+    </body>
+</html>        

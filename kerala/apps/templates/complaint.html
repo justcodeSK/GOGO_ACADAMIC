@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+    <head>
+        {% load static %}
+        <title>Complaints</title>
+        <link rel="stylesheet" href="{% static 'rgb2.css' %}">
+    </head>
+    <body>
+        <div class="container">
+            <div class="title"> Complaints</div>
+            <div class="content">
+                <form action=#>
+                    <div class="detail">
+            <div class="text">
+                <span class="detail"><b>Complaint ID</b></span>
+              <input type="text" placeholder="Complaint ID" name="" value=""/>
+            </div>
+            <div class="text">
+                <span class="detail"><b>User ID</b></span>
+                <input type="text" placeholder="Enter the User ID" name="" value=""/>
+             </div>
+            <div class="text">
+                <span class="detail"><b>Address</b></span>
+                <textarea placeholder="Enter the address" class="form-control" rows=4></textarea>
+             </div>
+            <div class="text">
+                <span class="detail"><b>Complaint</b></span>
+               <textarea placeholder="Enter the Complaint" class="form-control" rows=4></textarea>
+            </div>
+            <div class="text">
+                <span class="detail"><b>Date & Time</b></span>
+                <input type="datetime-local" placeholder="Complaint Date & Time" name="" value=""/>
+             </div>
+             <div class="text">
+                <span class="detail"><b>Status</b></span>
+                <input type="text" placeholder="Status" name="" value=""/>
+             </div>
+             <div class="button">
+             <input type="submit" value="Submit"/>
+             </div>
+        </div>
+    </div>
+    </div>
+    </form>
+    </body>
+</html>        

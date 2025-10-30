@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+    <head>
+        {% load static %}
+        <title>Bus Route</title>
+        <link rel="stylesheet" href="{% static 'rgb2.css' %}">
+    </head>
+    <body>
+        
+        <div class="container">
+            <div class="title"> Add Bus Route</div>
+            <div class="content">
+                <form method="post" action="/addbusr/">
+                    {% csrf_token %}
+                    <div class="detail">
+            <div class="text">
+                <span class="detail"><b>Bus Route ID</b></span>
+              <input type="text" placeholder="Enter the  Route ID of Bus" name="busrid" value=""/>
+            </div>
+            <div class="text">
+                <span class="detail"><b>Route Name</b></span>
+                <input type="text" placeholder="Enter the name of Route" name="routename" value=""/>
+             </div>
+            
+            <div class="text">
+                <span class="detail"><b>Start Point</b></span>
+                <input type="text" placeholder="Enter the Starting Point" name="spoint" value=""/>
+             </div>
+             <div class="text">
+                <span class="detail"><b>End Point</b></span>
+                <input type="text" placeholder="Enter the Ending Point" name="epoint" value=""/>
+             </div>
+             <div class="text">
+                <span class="detail"><b>Status</b></span>
+                <input type="text" placeholder="Status" name="status" value=""/>
+             </div>
+             <div class="button">
+            <input type="submit" class="button" value="Submit"/>
+            </div>
+        </div>
+    </div>
+</div>
+    </form>
+    </body>
+</html>        

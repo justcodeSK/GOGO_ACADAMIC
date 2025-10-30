@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        {% load static %}
+        <title>Welcome</title>
+        <link rel="stylesheet" type="text/css" href="{% static 'bus.css' %}">
+        
+    </head>
+    <body>
+        {% load static %}
+        <header>
+            <div class="main">
+                <div class="logo">
+                    <img src="{% static 'lo4.png' %}">
+                </div>
+                <ul>
+                    <li class="active"><a href="#">HOME</a></li>
+                    <li><a href="#feature" >SERVICES</a></li>
+                    <li><a href="" >DOWNLOAD</a></li>
+                    <li><a href="#contact" >CONTACT US</a></li>
+                    <li><div class="dropdown">
+                        <button class="dropbtn">LOGIN</button>
+                        <div class="dropdown-content">
+                            <a href="/login">USER LOGIN</a>
+                            <a href="/login1">ADMIN LOGIN</a>
+                            
+                          </div>
+                    </div></li>
+                </ul>
+                </div>
+                <div class="title">
+                    <h1>Travel Without Any Stumble</h1>
+                </div>
+                <div class="button">
+                    <a href="#" class="btn">Let's Go</a>
+                    <a href="#" class="btn">Buses</a>  
+                </div>
+            </div>
+        </header>
+        <!--Features-->
+        <section id="feature">
+            <div class="title-text">
+               
+                <h1>SERVICES</h1>
+            </div>
+            <div class="feature-box">
+                <div class="features">
+                    <h1>QR CODE PAYMENT</h1>
+                    <div class="features-img">
+                        <img src="{% static 'qr.jpg' %}"/>
+                    </div>
+                    
+                    <h1>REALTIME NOTIFICATION</h1>
+                    <div class="features-img">
+                         <img src="{% static 'noti.jpg' %}"/>
+                        </div>
+                    <div class="features-dec">
+                        
+                        
+                    </div>
+                        <h1>MANUAL TRACKING</h1>
+                        <div class="features-img">
+                            <img src="{% static 'gps.png' %}"/>
+                        </div>
+                    </div>
+    
+                   
+
+                    
+                    
+                </div>
+                
+                
+                
+            </div>
+
+        
+        
+
+        </section>
+        <!--Meetus-->
+        <section id="contact">
+            <div class="footer">
+                <h1>CONTACT US</h1>
+                <h2>WE   ARE   READY   TO   LEAD   YOU   INTO   FUTURE</h2>
+            </div>
+            <div class="box">
+                <form>
+                    <input type="text" name="name" class="form-control" placeholder="Enter Your Name" required><br>
+                    <input type="email" name="email" class="form-control" placeholder="Enter Your Email" required><br>
+                    <textarea name="message" class="form-control" placeholder="Message" rows="4" required></textarea><br>
+                    <input type="submit" class="form-control submit" value="SEND MESSAGE">
+                </form>
+            </div>
+
+        </section>
+
+
+    </body>
+</html>

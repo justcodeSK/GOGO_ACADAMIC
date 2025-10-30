@@ -1,0 +1,119 @@
+body,h1,h2,h3,h4,h5,h6 
+{
+    font-family: "Raleway", sans-serif
+}
+
+body, html
+{
+    height: 100%;
+    line-height: 1.8;
+}
+
+body
+{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.top
+{
+	clear:both;
+	overflow:auto;
+	background-color:whitesmoke;   
+}
+
+.n1{float:right;}
+
+.n2{float:left;}
+
+ul,li
+{
+	display: inline-block; 
+	font-size:20px; 
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+	color:black;
+  }
+.logo
+{
+    color:white;
+    font-size: 80px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 10px;
+    text-shadow: 1px 1px 2px black;
+}
+
+.logosub
+{
+    color:white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:25px;
+}
+
+.btn,.button
+{
+    border:none;
+    display:inline-block;
+    padding:8px 16px;
+    vertical-align:middle;
+    overflow:hidden;
+    text-decoration:none;
+    color:inherit;
+    background-color:inherit;
+    text-align:center;
+    cursor:pointer;
+    white-space:nowrap;
+}
+
+.p1
+{
+    color: #ff6969;
+    font-family: serif;
+    font-size: 1.5rem;
+    margin-top: 323px;
+    margin-left: 162px;
+    
+}
+
+.p2
+{
+    margin-left:130px ;
+	margin-top: -10px;
+	color: #293964;
+}
+
+.p3
+{
+    color: #ff6969;
+    font-family: serif;
+    font-size: 1.5rem;
+    margin-top: -165px;
+    margin-left: 564px;
+}
+
+.p4
+{
+    margin-left: 514px;
+	margin-top: -10px;
+	color: #293964;
+}
+
+.p5
+{
+    color: #ff6969;
+    font-family: serif;
+    font-size: 1.5rem;
+    margin-top: -178px;
+    margin-left: 985px;
+}
+
+.p6
+{
+    margin-left: 911px;
+	margin-top: -11px;
+	color: #293964;
+}
+.about
+{
+    float:left;width:100%; 
+}

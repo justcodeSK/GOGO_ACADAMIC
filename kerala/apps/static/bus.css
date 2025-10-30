@@ -1,0 +1,289 @@
+*
+{
+    margin:0;
+    padding:0;
+    font-family:"Raleway", sans-serif;
+}
+
+html,body
+{
+    width:100%;
+    margin: 0px;
+    padding: 0px;
+    overflow-x: hidden;
+
+}
+header
+{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(bg.jpg);
+    height:100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+ul
+{
+    float: right;
+    list-style-type: none;
+    margin-top: 25px;
+}
+
+ul li
+{
+    display: inline-block;
+}
+
+ul li a
+{
+    text-decoration: none;
+    color: #fff;
+    padding :5px 20px;
+    border: 1px solid #fff transparent;
+    transition: 0.6s ease;
+}
+
+ul li a:hover
+{
+    background-color: #fff;
+    color:#000;
+}
+
+ul li.active a
+{
+    background-color: #fff;
+    color:#000;
+}
+
+
+  
+.dropdown .dropbtn 
+{
+    
+    font-size: 16px;  
+    border: none;
+    outline: none;
+    color:#fff;
+    padding: 5px 20px;
+    background-color: inherit;
+    
+}
+
+.dropdown:hover .dropbtn {
+    background-color:#fff;
+    color:#000;
+    
+  }
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    z-index: 1;
+  }
+  
+  .dropdown-content a {
+    text-decoration: none;
+    color: #fff;
+    padding :5px 20px;
+    border: 1px solid #fff transparent;
+    transition: 0.6s ease;
+  }
+  
+  .dropdown-content a:hover 
+  {
+    background-color: #fff;
+    color:#000;
+  }
+  
+  .dropdown:hover .dropdown-content 
+  {
+    display: block;
+    background: transparent;
+  }
+.logo img
+{
+    float: left;
+    width: 100px;
+    height: auto;
+}
+
+.main
+{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.title
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-shadow: 1px 1px 2px black;
+    font-family:"Raleway", sans-serif;
+}
+
+.title h1
+{
+    color:#fff;
+    font-size: 50px;
+}
+
+.button
+{
+    position: absolute;
+    top: 62%;
+    left: 50%;
+    transform: translate(-50%,-50%); 
+}
+
+.btn
+{
+    border:1px solid #fff;
+    padding: 10px 30px;
+    color: #fff;
+    text-decoration: none;
+    transition: 0.6s ease;
+
+}
+.btn:hover
+{
+    background-color: #fff;
+    color:#000;
+}
+
+/*feature*/
+#feature
+{
+    width: 100%;
+    padding: 70px 0;
+}
+
+.title-text
+{
+    text-align: center;
+    padding-bottom: 70px;
+    
+
+}
+
+
+
+
+.title-text h1
+{
+    font-size: 50px;
+    
+    
+
+}
+
+.feature-box
+{
+    width:80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+}
+
+.features
+{
+    flex-basis: 100%;
+}
+.features-img
+{
+    flex-basis: 50%;
+    margin: auto;
+    
+}
+
+.features-img img
+{
+    width:40%;
+    
+}
+
+.features h1
+{
+    align-items: center;
+    margin-bottom: 10px;
+    color:blue; 
+    font-weight: bold;
+}
+.feature h1
+{
+    text-align: center;;
+
+}
+
+/*contact*/
+
+#contact
+{
+    margin:0;
+    padding:0;
+    text-align: center;
+    background: url(cu7.jpg);
+    font-family:'Times New Roman', Times, serif;
+}
+
+.footer
+{
+    margin-top: 100px;
+    color:#fff;
+
+}
+
+.footer h1
+{
+    font-size: 32px;
+    line-height: 50px;
+}
+
+.footer h2
+{
+    font-size: 16px;
+}
+
+form
+{
+    margin-top: 50px;
+}
+
+.form-control
+{
+    width: 600px;
+    background: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid gray;
+    color:#fff;
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+input
+{
+    height:45px;
+
+}
+
+form .submit
+{
+    background-color: #ff5722;
+    border-color: transparent;
+    color: #fff;
+    font-size: 20px;
+    letter-spacing: 2px;
+    height: 50px;
+    margin-top: 20px;
+
+}
+
+form .submit:hover
+{
+    background-color: #f44336;
+    cursor:pointer;
+}
